@@ -1,0 +1,66 @@
+PyVis error:
+Traceback (most recent call last):
+  File "C:\Users\ashok\recon-dashboard\utils\visualize.py", line 73, in create_pyvis_graph
+    if not net.get_node(node_id):
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ashok\recon-dashboard\.venv\Lib\site-packages\pyvis\network.py", line 738, in get_node
+    return self.node_map[n_id]
+           ~~~~~~~~~~~~~^^^^^^
+KeyError: '45.33.32.156:22'
+
+
+PyVis error:
+Traceback (most recent call last):
+  File "C:\Users\ashok\recon-dashboard\utils\visualize.py", line 73, in create_pyvis_graph
+    if not net.get_node(node_id):
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ashok\recon-dashboard\.venv\Lib\site-packages\pyvis\network.py", line 738, in get_node
+    return self.node_map[n_id]
+           ~~~~~~~~~~~~~^^^^^^
+KeyError: '45.33.32.156:22'
+
+
+PyVis error:
+Traceback (most recent call last):
+  File "C:\Users\ashok\recon-dashboard\utils\visualize.py", line 73, in create_pyvis_graph
+    if not net.get_node(node_id):
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ashok\recon-dashboard\.venv\Lib\site-packages\pyvis\network.py", line 738, in get_node
+    return self.node_map[n_id]
+           ~~~~~~~~~~~~~^^^^^^
+KeyError: '45.33.32.156:22'
+
+
+PyVis error:
+Traceback (most recent call last):
+  File "C:\Users\ashok\recon-dashboard\utils\visualize.py", line 73, in create_pyvis_graph
+    if not net.get_node(node_id):
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ashok\recon-dashboard\.venv\Lib\site-packages\pyvis\network.py", line 738, in get_node
+    return self.node_map[n_id]
+           ~~~~~~~~~~~~~^^^^^^
+KeyError: '45.33.32.156:22'
+
+
+PyVis error:
+Traceback (most recent call last):
+  File "C:\Users\ashok\recon-dashboard\utils\visualize.py", line 77, in create_pyvis_graph
+    if not net.get_node(node_id):
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ashok\recon-dashboard\.venv\Lib\site-packages\pyvis\network.py", line 738, in get_node
+    return self.node_map[n_id]
+           ~~~~~~~~~~~~~^^^^^^
+KeyError: '45.33.32.156:22'
+
+
+PyVis error:
+Traceback (most recent call last):
+  File "C:\Users\ashok\recon-dashboard\utils\visualize.py", line 77, in create_pyvis_graph
+    if not net.get_node(node_id):
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ashok\recon-dashboard\.venv\Lib\site-packages\pyvis\network.py", line 738, in get_node
+    return self.node_map[n_id]
+           ~~~~~~~~~~~~~^^^^^^
+KeyError: '45.33.32.156:22'
+
+
